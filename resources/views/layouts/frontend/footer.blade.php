@@ -10,6 +10,7 @@
                 <p>Techudio</p>
                 <div class="pressed"></div>
             </div>
+            {{-- Social icons hidden (uncomment to show again)
             <ul class="site-footer__socials">
                 <li>
                     <a href="#" aria-label="YouTube"><img src="{{ asset('frontend/assets/icons/youtube.svg') }}" alt="" /></a>
@@ -30,6 +31,7 @@
                     <a href="#" aria-label="Telegram"><img src="{{ asset('frontend/assets/icons/telegram.svg') }}" alt="" /></a>
                 </li>
             </ul>
+            --}}
             <p class="site-footer__copy">© 2026 Techudio. All rights reserved.</p>
         </div>
 
@@ -37,20 +39,18 @@
             <div class="site-footer__col site-footer__col--main">
                 <p class="site-footer__heading site-footer__heading--bold">Techudio</p>
                 <ul>
-                    <li><a href="#">Grants</a></li>
-                    <li><a href="#">Projects</a></li>
-                    <li><a href="#">Media Kit</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Disclaimer</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="{{ route('home') }}">Home</a></li>
+                    <li><a href="{{ route('home') }}#services">Our Services</a></li>
+                    <li><a href="{{ route('home') }}#how-it-works">How it Works</a></li>
+                    <li><a href="{{ route('home') }}#our-work">Our Work</a></li>
                 </ul>
             </div>
             <div class="site-footer__col site-footer__col--connect">
-                <p class="site-footer__heading">Get Connected</p>
+                <p class="site-footer__heading">Quick Links</p>
                 <ul>
-                    <li><a href="#">Ecosystem</a></li>
-                    <li><a href="#">Blog</a></li>
-                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="{{ route('quote') }}">Get a Free Quote</a></li>
+                    <li><a href="{{ route('contact') }}">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
                 </ul>
             </div>
             <div class="site-footer__lang">

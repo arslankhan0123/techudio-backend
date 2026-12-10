@@ -241,12 +241,11 @@
               <div class="collapse show" id="faq-4">
                 <p class="faq-card__answer">
                   We follow structured agile methodologies. You get a dedicated technical product manager,
-                  direct Slack channel access, and routine sprint demo videos ensuring absolute transparency
-                  from roadmap to deployment.
+                  direct WhatsApp access, daily routine updates and  Teams/Google meet video calls about your project to ensure absolute transparency.
                 </p>
               </div>
             </div>
-            <button class="btn btn-solid" type="button">See more</button>
+            <!-- <button class="btn btn-solid" type="button">See more</button> -->
           </div>
         </section>
       </div>
