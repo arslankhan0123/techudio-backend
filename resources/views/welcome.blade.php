@@ -461,10 +461,10 @@
 
         <div class="aurora-band__body">
             <section class="container-fluid container-stats stats">
-                <h2 class="stats__title">Trusted by leading<br />companies worldwide.</h2>
+                <h2 class="stats__title">Trusted by Entrepreneur<br />Startups and Developer teams.</h2>
                 <ul class="stats__list">
                     <li>
-                        <p class="stats__value stats__value--pink text-gradient">500+</p>
+                        <p class="stats__value stats__value--pink text-gradient">30+</p>
                         <p class="stats__label">Enterprise clients</p>
                     </li>
                     <li>
@@ -472,7 +472,7 @@
                         <p class="stats__label">Uptime guaranteed</p>
                     </li>
                     <li>
-                        <p class="stats__value stats__value--green text-gradient">50M+</p>
+                        <p class="stats__value stats__value--green text-gradient">5M+</p>
                         <p class="stats__label">Lines of code delivered</p>
                     </li>
                 </ul>
@@ -642,7 +642,7 @@
     </section>
 
     <!-- Testimonials -->
-    <section class="testimonials">
+    <!-- <section class="testimonials">
         <div class="testimonials__decor" aria-hidden="true">
             <img
                 class="testimonials__glow testimonials__glow--purple"
@@ -741,6 +741,6 @@
                 <a href="#">Read the Sealevel documentation</a>
             </p>
         </div>
-    </section>
+    </section> -->
 </main>
 @endsection
