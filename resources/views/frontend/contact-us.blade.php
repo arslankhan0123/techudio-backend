@@ -117,7 +117,7 @@
           </form>
 
           <aside class="contact-info">
-            <div class="info-card">
+            <!-- <div class="info-card">
               <img class="info-card__glow" src="{{ asset('frontend/assets/glows/info-purple.svg') }}" alt="" />
               <div class="info-card__icon" style="--info-color: var(--tq-violet)">
                 <img src="{{ asset('frontend/assets/icons/map-pin.svg') }}" alt="" />
@@ -128,17 +128,17 @@
                   <p>Remote Working</p>
                 </div>
               </div>
-            </div>
+            </div> -->
             <div class="info-card">
               <img class="info-card__glow" src="{{ asset('frontend/assets/glows/info-cyan.svg') }}" alt="" />
               <div class="info-card__icon" style="--info-color: var(--tq-cyan)">
                 <img src="{{ asset('frontend/assets/icons/mail.svg') }}" alt="" />
               </div>
               <div class="info-card__body">
-                <h3 class="info-card__title">General &amp; Support Email</h3>
+                <h3 class="info-card__title">Inquiry &amp; Support Email</h3>
                 <div class="info-card__values">
-                  <p>hello@techudio.com</p>
                   <p>support@techudio.com</p>
+                  <p>ali@techudio.com</p>
                 </div>
               </div>
             </div>
@@ -150,7 +150,8 @@
               <div class="info-card__body">
                 <h3 class="info-card__title">Contact Phone</h3>
                 <div class="info-card__values">
-                  <p>+1 (555) 123-4567</p>
+                  <p>+33 782892338</p>
+                  <p>+1 (502) 343 3655</p>
                   <p>Available 24/7 for Enterprise Support</p>
                 </div>
               </div>
