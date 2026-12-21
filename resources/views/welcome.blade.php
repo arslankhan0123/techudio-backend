@@ -574,7 +574,7 @@
     </div>
 
     <!-- Our work -->
-    <section id="our-work" class="work">
+    <!-- <section id="our-work" class="work">
         <div class="container-fluid container-narrow work__inner">
             <div class="work__glow" aria-hidden="true"><img src="{{ asset('frontend/assets/images/work-glow.png') }}" alt="" /></div>
 
@@ -632,7 +632,7 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
     <!-- Testimonials -->
     <!-- <section class="testimonials">

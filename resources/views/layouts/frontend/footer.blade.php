@@ -42,7 +42,7 @@
                     <li><a href="{{ route('home') }}">Home</a></li>
                     <li><a href="{{ route('home') }}#services">Our Services</a></li>
                     <li><a href="{{ route('home') }}#how-it-works">How it Works</a></li>
-                    <li><a href="{{ route('home') }}#our-work">Our Work</a></li>
+                    <!-- <li><a href="{{ route('home') }}#our-work">Our Work</a></li> -->
                 </ul>
             </div>
             <div class="site-footer__col site-footer__col--connect">
