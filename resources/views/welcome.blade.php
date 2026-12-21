@@ -461,10 +461,10 @@
 
         <div class="aurora-band__body">
             <section class="container-fluid container-stats stats">
-                <h2 class="stats__title">Trusted by leading<br />companies worldwide.</h2>
+                <h2 class="stats__title">Trusted by Entrepreneur<br />Startups and Developer teams.</h2>
                 <ul class="stats__list">
                     <li>
-                        <p class="stats__value stats__value--pink text-gradient">500+</p>
+                        <p class="stats__value stats__value--pink text-gradient">30+</p>
                         <p class="stats__label">Enterprise clients</p>
                     </li>
                     <li>
@@ -472,7 +472,7 @@
                         <p class="stats__label">Uptime guaranteed</p>
                     </li>
                     <li>
-                        <p class="stats__value stats__value--green text-gradient">50M+</p>
+                        <p class="stats__value stats__value--green text-gradient">5M+</p>
                         <p class="stats__label">Lines of code delivered</p>
                     </li>
                 </ul>
@@ -574,7 +574,7 @@
     </div>
 
     <!-- Our work -->
-    <section id="our-work" class="work">
+    <!-- <section id="our-work" class="work">
         <div class="container-fluid container-narrow work__inner">
             <div class="work__glow" aria-hidden="true"><img src="{{ asset('frontend/assets/images/work-glow.png') }}" alt="" /></div>
 
@@ -583,24 +583,32 @@
                 <a class="work__more" href="#">Explore more our work<span class="pressed"></span></a>
             </div>
 
+            <style>
+                .work-img-label{position:absolute;top:0;left:0;width:100%;height:220px;display:flex;align-items:center;justify-content:center;padding:16px;text-align:center;color:#fff;font-family:var(--font-helvetica);font-size:34px;font-weight:700;pointer-events:none;}
+                .work-card .work-img-label{height:200px;font-size:34px;}
+                @media (min-width:1200px){.work-feature .work-img-label{width:551px;height:310px;font-size:48px;}}
+            </style>
             <a class="work-feature" href="#">
-                <img class="work-feature__image" src="{{ asset('frontend/assets/images/work-helium.png') }}" alt="" />
+                <img class="work-feature__image" src="{{ asset('frontend/assets/images/work-quicknews-global.png') }}" alt="" />
+                <span class="work-img-label">QuickNews</span>
                 <h3 class="work-feature__title">
-                    <span>Helium brings real-world </span>
-                    <span>5G networks on Techudio </span>
+                    <span>QuickNews Global brings </span>
+                    <span>AI news in 45 words with </span>
+                    <span>Verif-AI verification </span>
                 </h3>
                 <div class="pressed"></div>
             </a>
 
-            <div class="row row-cols-1 row-cols-md-3 work__grid">
+            <div class="row row-cols-1 row-cols-md-2 work__grid">
                 <div class="col">
                     <a class="work-card" href="#">
-                        <img class="work-card__image" src="{{ asset('frontend/assets/images/work-gainforest.png') }}" alt="" />
+                        <img class="work-card__image" style="aspect-ratio:auto;height:200px;" src="{{ asset('frontend/assets/images/work-sportskoor.png') }}" alt="" />
+                        <span class="work-img-label">SportsKoor</span>
                         <div class="work-card__body">
                             <h3 class="work-card__title">
-                                <span>GainForest brings </span>
-                                <span>transparency to climate </span>
-                                <span>preservation efforts </span>
+                                <span>SportsKoor connects </span>
+                                <span>sports talent with jobs </span>
+                                <span>on a dedicated portal </span>
                             </h3>
                             <span class="work-card__arrow"><img src="{{ asset('frontend/assets/icons/arrow-circle-right.svg') }}" alt="" /></span>
                         </div>
@@ -609,28 +617,13 @@
                 </div>
                 <div class="col">
                     <a class="work-card" href="#">
-                        <img class="work-card__image" src="{{ asset('frontend/assets/images/work-hivemapper.png') }}" alt="" />
+                        <img class="work-card__image" style="aspect-ratio:auto;height:200px;" src="{{ asset('frontend/assets/images/work-quicknews-app.png') }}" alt="" />
+                        <span class="work-img-label">QuickNews App</span>
                         <div class="work-card__body">
                             <h3 class="work-card__title">
-                                <span>Hivemapper </span>
-                                <span>decentralizes mapping </span>
-                                <span>with better real-time data </span>
-                                <span>and community </span>
-                                <span>incentives </span>
-                            </h3>
-                            <span class="work-card__arrow"><img src="{{ asset('frontend/assets/icons/arrow-circle-right.svg') }}" alt="" /></span>
-                        </div>
-                        <div class="pressed"></div>
-                    </a>
-                </div>
-                <div class="col">
-                    <a class="work-card work-card--offset" href="#">
-                        <img class="work-card__image" src="{{ asset('frontend/assets/images/work-asics.png') }}" alt="" />
-                        <div class="work-card__body">
-                            <h3 class="work-card__title">
-                                <span>ASICS builds loyalty </span>
-                                <span>program with Techudio </span>
-                                <span>Pay </span>
+                                <span>QuickNews App delivers </span>
+                                <span>AI news summaries on </span>
+                                <span>iOS and Android </span>
                             </h3>
                             <span class="work-card__arrow"><img src="{{ asset('frontend/assets/icons/arrow-circle-right.svg') }}" alt="" /></span>
                         </div>
@@ -639,10 +632,10 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
     <!-- Testimonials -->
-    <section class="testimonials">
+    <!-- <section class="testimonials">
         <div class="testimonials__decor" aria-hidden="true">
             <img
                 class="testimonials__glow testimonials__glow--purple"
@@ -741,6 +734,6 @@
                 <a href="#">Read the Sealevel documentation</a>
             </p>
         </div>
-    </section>
+    </section> -->
 </main>
 @endsection

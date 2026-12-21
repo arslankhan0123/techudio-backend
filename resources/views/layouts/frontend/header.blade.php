@@ -21,7 +21,7 @@
                         <li class="nav-item"><a class="nav-link" href="{{ route('home') }}">Home</a></li>
                         <li class="nav-item"><a class="nav-link" href="{{ route('home') }}#services">Our Services</a></li>
                         <li class="nav-item"><a class="nav-link" href="{{ route('home') }}#how-it-works">How it Works</a></li>
-                        <li class="nav-item"><a class="nav-link" href="{{ route('home') }}#our-work">Our Work</a></li>
+                        <!-- <li class="nav-item"><a class="nav-link" href="{{ route('home') }}#our-work">Our Work</a></li> -->
                     </ul>
                     <div class="site-nav__actions">
                         <a class="btn btn-quote" href="{{ route('quote') }}">Get a Free Quote</a>
